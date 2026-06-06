@@ -1,0 +1,98 @@
+```html
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>너에게 보내는 편지</title>
+
+<style>
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#f8f3eb;
+    font-family:"Malgun Gothic", sans-serif;
+}
+
+.container{
+    text-align:center;
+}
+
+.envelope{
+    width:250px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.envelope:hover{
+    transform:scale(1.05);
+}
+
+.letter{
+    display:none;
+    margin-top:20px;
+    background:white;
+    width:500px;
+    max-width:90vw;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.15);
+    line-height:1.8;
+    text-align:left;
+}
+
+h2{
+    text-align:center;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- 편지지 이미지 -->
+    <img
+    src="https://cdn-icons-png.flaticon.com/512/561/561127.png"
+    class="envelope"
+    onclick="openLetter()">
+
+    <p>📩 편지지를 눌러보세요</p>
+
+    <div class="letter" id="letter">
+        <h2>To. 친구 이름</h2>
+
+        <p>
+        안녕.<br><br>
+
+        이건 내가 너에게 남기고 싶었던 편지야.
+
+        여기에 원하는 내용을 자유롭게 적으면 돼.
+        고마웠던 이야기,
+        추억,
+        생일 축하,
+        고백,
+        응원 메시지 등 무엇이든 가능해.
+        <br><br>
+
+        앞으로도 좋은 일만 가득하길 바랄게.
+        <br><br>
+
+        From. 내 이름
+        </p>
+    </div>
+
+</div>
+
+<script>
+function openLetter(){
+    document.getElementById("letter").style.display="block";
+}
+</script>
+
+</body>
+</html>
+```
